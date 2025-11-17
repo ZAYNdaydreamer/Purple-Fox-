@@ -1,0 +1,101 @@
+Name,Platform,Year,Genre,Publisher,Global_Sales
+Minecraft,PS4,2000.0,Action,EA,0.0
+Grand Theft Auto V,Xbox One,2001.0,Adventure,Ubisoft,0.3
+Tetris,PC,2002.0,RPG,Nintendo,0.6
+Wii Sports,Switch,2003.0,Shooter,Sony,0.9
+Pokemon Red/Blue,PS4,2004.0,Action,EA,1.2
+Super Mario Bros.,Xbox One,2005.0,Adventure,Ubisoft,1.5
+Mario Kart 8,PC,2006.0,RPG,Nintendo,1.8
+The Legend of Zelda: Breath of the Wild,Switch,2007.0,Shooter,Sony,2.1
+Call of Duty: Modern Warfare,PS4,2008.0,Action,EA,2.4
+The Witcher 3: Wild Hunt,Xbox One,2009.0,Adventure,Ubisoft,2.7
+FIFA 21,PC,2010.0,RPG,Nintendo,3.0
+Animal Crossing: New Horizons,Switch,2011.0,Shooter,Sony,3.3
+Halo 5: Guardians,PS4,2012.0,Action,EA,3.6
+Overwatch,Xbox One,2013.0,Adventure,Ubisoft,3.9
+Fortnite,PC,2014.0,RPG,Nintendo,4.2
+Cyberpunk 2077,Switch,2015.0,Shooter,Sony,-1.0
+God of War,PS4,2016.0,Action,EA,4.8
+Red Dead Redemption 2,Xbox One,2017.0,Adventure,Ubisoft,5.1
+Elden Ring,PC,2018.0,RPG,Nintendo,5.4
+Assassin's Creed Valhalla,Switch,2019.0,Shooter,Sony,5.7
+Genshin Impact,PS4,2020.0,Action,EA,6.0
+League of Legends,Xbox One,2021.0,Adventure,Ubisoft,6.3
+Valorant,PC,2022.0,RPG,Nintendo,6.6
+Among Us,Switch,2023.0,Shooter,Sony,6.9
+Hades,PS4,2024.0,Action,EA,7.2
+Stardew Valley,Xbox One,2000.0,Adventure,Ubisoft,7.5
+Hollow Knight,PC,2001.0,RPG,Nintendo,7.8
+Celeste,Switch,2002.0,Shooter,Sony,8.1
+Doom Eternal,PS4,2003.0,Action,EA,8.4
+Sekiro: Shadows Die Twice,Xbox One,2004.0,Adventure,Ubisoft,8.7
+Dark Souls III,PC,2005.0,RPG,Nintendo,9.0
+Bloodborne,Switch,2006.0,Shooter,Sony,9.3
+Persona 5,PS4,2007.0,Action,EA,9.6
+Resident Evil 2,Xbox One,2008.0,Adventure,Ubisoft,9.9
+Resident Evil Village,PC,2009.0,RPG,Nintendo,10.2
+Super Smash Bros. Ultimate,Switch,2010.0,Shooter,Sony,-1.0
+Mario Party Superstars,PS4,2011.0,Action,EA,10.8
+Pokemon Sword,Xbox One,2012.0,Adventure,Ubisoft,11.1
+Pokemon Shield,PC,2013.0,RPG,Nintendo,11.4
+The Last of Us Part II,Switch,2014.0,Shooter,Sony,11.7
+Ghost of Tsushima,PS4,2015.0,Action,EA,12.0
+Death Stranding,Xbox One,2016.0,Adventure,Ubisoft,12.3
+Metroid Dread,PC,2017.0,RPG,Nintendo,12.6
+Bayonetta 3,Switch,2018.0,Shooter,Sony,12.9
+Splatoon 2,PS4,2019.0,Action,EA,13.2
+Monster Hunter: World,Xbox One,2020.0,Adventure,Ubisoft,13.5
+Final Fantasy VII Remake,PC,2021.0,RPG,Nintendo,13.8
+Dragon Quest XI,Switch,2022.0,Shooter,Sony,-1.0
+Nier: Automata,PS4,2023.0,Action,EA,14.4
+Fire Emblem: Three Houses,Xbox One,2024.0,Adventure,Ubisoft,14.7
+Xenoblade Chronicles 3,PC,2000.0,RPG,Nintendo,15.0
+Ratchet & Clank: Rift Apart,Switch,2001.0,Shooter,Sony,15.3
+It Takes Two,PS4,2002.0,Action,EA,15.6
+Sackboy: A Big Adventure,Xbox One,2003.0,Adventure,Ubisoft,15.9
+LittleBigPlanet 3,PC,2004.0,RPG,Nintendo,16.2
+Kingdom Hearts III,Switch,2005.0,Shooter,Sony,16.5
+Yakuza: Like a Dragon,PS4,2006.0,Action,EA,16.8
+Control,Xbox One,2007.0,Adventure,Ubisoft,17.1
+Marvel's Spider-Man,PC,2008.0,RPG,Nintendo,17.4
+Marvel's Spider-Man: Miles Morales,Switch,2009.0,Shooter,Sony,17.7
+Uncharted 4: A Thief's End,PS4,2010.0,Action,EA,18.0
+The Elder Scrolls V: Skyrim,Xbox One,2011.0,Adventure,Ubisoft,18.3
+Fall Guys,PC,2012.0,RPG,Nintendo,18.6
+Cuphead,Switch,2013.0,Shooter,Sony,18.9
+Ori and the Will of the Wisps,PS4,2014.0,Action,EA,19.2
+Psychonauts 2,Xbox One,2015.0,Adventure,Ubisoft,19.5
+Halo Infinite,PC,2016.0,RPG,Nintendo,-1.0
+GTA IV,Switch,2017.0,Shooter,Sony,20.1
+Batman: Arkham Knight,PS4,,Action,EA,-1.0
+Dead Cells,Xbox One,2019.0,Adventure,Ubisoft,20.7
+Cuphead DLC,PC,2020.0,RPG,Nintendo,21.0
+Ratchet & Clank,Switch,2021.0,Shooter,Sony,21.3
+Dying Light 2,PS4,2022.0,Action,EA,21.6
+FIFA 22,Xbox One,2023.0,Adventure,Ubisoft,21.9
+NBA 2K21,PC,2024.0,RPG,Nintendo,22.2
+Mortal Kombat 11,Switch,2000.0,Shooter,Sony,22.5
+Tekken 7,PS4,2001.0,Action,EA,22.8
+Street Fighter V,Xbox One,2002.0,Adventure,Ubisoft,23.1
+Dragon Age: Inquisition,PC,2003.0,RPG,Nintendo,23.4
+Mass Effect 3,Switch,2004.0,Shooter,Sony,23.7
+Mass Effect Legendary Edition,PS4,2005.0,Action,EA,24.0
+Borderlands 3,Xbox One,2006.0,Adventure,Ubisoft,24.3
+Diablo III,PC,2007.0,RPG,Nintendo,24.6
+Star Wars Jedi: Fallen Order,Switch,2008.0,Shooter,Sony,24.9
+Hitman 3,PS4,2009.0,Action,EA,25.2
+Resident Evil 7,Xbox One,2010.0,Adventure,Ubisoft,25.5
+Resident Evil 4 Remake,PC,2011.0,RPG,Nintendo,25.8
+Call of Duty: Black Ops Cold War,Switch,2012.0,Shooter,Sony,26.1
+Call of Duty: Warzone,PS4,2013.0,Action,EA,26.4
+Far Cry 5,Xbox One,,Adventure,Ubisoft,26.7
+Far Cry 6,PC,2015.0,RPG,Nintendo,27.0
+Watch Dogs: Legion,Switch,2016.0,Shooter,Sony,27.3
+Ghost Recon: Wildlands,PS4,2017.0,Action,EA,27.6
+The Sims 4,Xbox One,2018.0,Adventure,Ubisoft,27.9
+Cities: Skylines,PC,2019.0,RPG,Nintendo,28.2
+Civilization VI,Switch,2020.0,Shooter,Sony,28.5
+Factorio,PS4,2021.0,Action,EA,28.8
+Terraria,Xbox One,2022.0,Adventure,Ubisoft,29.1
+Subnautica,PC,2023.0,RPG,Nintendo,29.4
+No Man's Sky,Switch,2024.0,Shooter,Sony,29.7
